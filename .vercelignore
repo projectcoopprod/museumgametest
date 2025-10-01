@@ -1,0 +1,23 @@
+# Ignore Git and local files
+.git/
+.gitignore
+.gitattributes
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Node artifacts (if any)
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Unity local build caches (not present here but safe)
+Library/
+Logs/
+Obj/
+Temp/
+Builds/
+
